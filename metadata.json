@@ -1,0 +1,6 @@
+{
+  "name": "Camera",
+  "description": "Pro camera app with Liquid Glass UI, device auto-calibration, OpenGL ES 3.0 color science (Log & 3D LUT), smooth Cubic-Bezier zoom, and 8 shooting modes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
